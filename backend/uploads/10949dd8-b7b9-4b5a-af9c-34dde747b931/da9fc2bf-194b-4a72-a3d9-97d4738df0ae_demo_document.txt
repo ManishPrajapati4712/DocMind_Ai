@@ -1,0 +1,49 @@
+Student Profile
+
+My name is Rahul Sharma.
+
+I am 21 years old.
+
+I live in Ahmedabad, Gujarat, India.
+
+I am studying Computer Science at Stanford University.
+
+I am in the third year of my degree.
+
+My student ID is STU2026001.
+
+My hobbies are swimming, reading books, coding, and playing chess.
+
+My favorite programming languages are Python, Java, and JavaScript.
+
+I know React.js, FastAPI, SQL, and Machine Learning basics.
+
+I want to become an AI Engineer.
+
+I have completed three projects:
+
+1. Smart Attendance System using Face Recognition
+2. AI Resume Analyzer
+3. DocMind AI Pro
+
+I have one internship experience at TechNova Solutions.
+
+My internship duration was 6 months.
+
+I worked on data analysis and dashboard development.
+
+My favorite subject is Artificial Intelligence.
+
+I usually study for 4 hours every day.
+
+My email address is [rahul.sharma@example.com](mailto:rahul.sharma@example.com).
+
+My phone number is 9876543210.
+
+I like coffee more than tea.
+
+My favorite sport is cricket.
+
+My favorite player is Virat Kohli.
+
+I speak English, Hindi, and Gujarati.

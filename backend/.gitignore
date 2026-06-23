@@ -1,0 +1,12 @@
+.env
+backend/uploads/
+backend/faiss_indexes/
+backend/chat_history/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+.pytest_cache/
